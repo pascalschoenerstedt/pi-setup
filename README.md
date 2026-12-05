@@ -21,14 +21,20 @@ Nicht im Repo (bewusst): `auth.json` (API-Keys), `sessions/`, `node_modules/` �
 
 ### 1. Repo holen
 
-Mit git (nach Windows-Installation ist oft schon git vorhanden; sonst Browser-Download):
+Zuerst git installieren (falls noch nicht vorhanden), z. B. per winget in PowerShell:
+
+```powershell
+winget install --id Git.Git -e --accept-source-agreements --accept-package-agreements
+```
+
+Danach **neues PowerShell-Fenster öffnen** (PATH) und klonen:
 
 ```powershell
 git clone https://github.com/pascalschoenerstedt/pi-setup.git
 cd pi-setup
 ```
 
-Ohne git — Repository als ZIP laden und entpacken:
+Ganz ohne git — Repository als ZIP laden und entpacken:
 
 ```powershell
 Invoke-WebRequest -Uri "https://github.com/pascalschoenerstedt/pi-setup/archive/refs/heads/main.zip" -OutFile "$env:TEMP\pi-setup.zip"

@@ -1,0 +1,17 @@
+# Windows-Kompatibilität: Verhindert kaputte Zeilenenden / Encoding-Probleme
+* text=auto
+
+# PowerShell/CMD müssen auf Windows-checkout CRLF haben
+*.ps1   text eol=crlf
+*.cmd   text eol=crlf
+*.bat   text eol=crlf
+
+# Konfiguration & Docs: LF im Working Tree, egal welches OS
+*.json  text eol=lf
+*.md    text eol=lf
+
+# Binaries nie anfassen
+*.png   binary
+*.jpg   binary
+*.zip   binary
+*.exe   binary

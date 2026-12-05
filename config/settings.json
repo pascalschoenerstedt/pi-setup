@@ -1,0 +1,21 @@
+{
+  "defaultProvider": "hyper",
+  "defaultModel": "qwen3.8-flash",
+  "defaultTools": [
+    "+codemode"
+  ],
+  "lastChangelogVersion": "1.8.0",
+  "packages": [
+    "npm:@charmland/pi-hyper-provider",
+    "npm:pi-btw",
+    "npm:pi-llm-wiki",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-secret-mask",
+    "npm:@bacnh85/pi-ponytail"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-llm-wiki\",\"scope\":\"user\"}": "0.1.0",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:@bacnh85/pi-ponytail\",\"scope\":\"user\"}": "0.1.18"
+  }
+}

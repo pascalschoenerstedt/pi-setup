@@ -1,0 +1,19 @@
+# Secrets - niemals versionieren
+auth.json
+secrets.json
+.env
+.env.*
+*.pem
+*.key
+
+# Node / Pakete
+node_modules/
+
+# Pi-Laufzeitdaten (kein Config-Bestandteil)
+sessions/
+*.log
+
+# Archives & Temp
+*.zip
+extract_tmp*/
+bin/

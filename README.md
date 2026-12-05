@@ -65,10 +65,4 @@ Falls Windows meldet „Herunterladungen blockiert“: Datei-Rechtsklick → Eig
 
 ## Windows Defender
 
-`setup.ps1` setzt Ausnahmen für:
-
-- Pfade: `%USERPROFILE%\.pi`, `%LOCALAPPDATA%\pnpm`, `%ProgramFiles%\nodejs`
-- Prozesse: `node.exe`, `pnpm.exe`, `git.exe`
-
-Grund: ohne Ausnahmen blockiert/verlangsamt Defender häufig Node-Installationen und pi-Prozesse (Scans von `node_modules`, Realtime-Delays). Die Änderungen nur laufen, wenn Defender aktiv ist — bei Drittanbieter-AV schlägt der Block fehl und wird als Warnung gemeldet.
-
+`setup.ps1` setzt automatisch Defender-Ausnahmen für `.pi`, `pnpm`, `nodejs` (Pfade) sowie `node.exe`/`pnpm.exe`/`git.exe` — ohne sie blockiert oder verlangsamt Defender häufig Node-Installationen. Bei Drittanbieter-AV wird nur eine Warnung ausgegeben; dann ggf. manuell dieselben Ausnahmen setzen.

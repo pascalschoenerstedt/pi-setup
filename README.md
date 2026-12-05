@@ -72,14 +72,3 @@ Falls Windows meldet „Herunterladungen blockiert“: Datei-Rechtsklick → Eig
 
 Grund: ohne Ausnahmen blockiert/verlangsamt Defender häufig Node-Installationen und pi-Prozesse (Scans von `node_modules`, Realtime-Delays). Die Änderungen nur laufen, wenn Defender aktiv ist — bei Drittanbieter-AV schlägt der Block fehl und wird als Warnung gemeldet.
 
-## GitHub-Repository anlegen (einmalig)
-
-```powershell
-cd C:\Users\pasca\pi-setup
-git init -b main
-git add .
-git commit -m "Initial: pi setup + config"
-# Repo auf github.com/neu anlegen (private empfohlen), dann:
-git remote add origin https://github.com/pascalschoenerstedt/pi-setup.git
-git push -u origin main
-```

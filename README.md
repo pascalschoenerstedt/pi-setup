@@ -24,14 +24,14 @@ Nicht im Repo (bewusst): `auth.json` (API-Keys), `sessions/`, `node_modules/` â€
 Mit git (nach Windows-Installation ist oft schon git vorhanden; sonst Browser-Download):
 
 ```powershell
-git clone https://github.com/<DEIN-NAME>/pi-setup.git
+git clone https://github.com/pascalschoenerstedt/pi-setup.git
 cd pi-setup
 ```
 
 Ohne git â€” Repository als ZIP laden und entpacken:
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/<DEIN-NAME>/pi-setup/archive/refs/heads/main.zip" -OutFile "$env:TEMP\pi-setup.zip"
+Invoke-WebRequest -Uri "https://github.com/pascalschoenerstedt/pi-setup/archive/refs/heads/main.zip" -OutFile "$env:TEMP\pi-setup.zip"
 Expand-Archive "$env:TEMP\pi-setup.zip" -DestinationPath "$env:TEMP\pi-setup"
 cd "$env:TEMP\pi-setup\pi-setup-main"
 ```
@@ -74,6 +74,6 @@ git init -b main
 git add .
 git commit -m "Initial: pi setup + config"
 # Repo auf github.com/neu anlegen (private empfohlen), dann:
-git remote add origin https://github.com/<DEIN-NAME>/pi-setup.git
+git remote add origin https://github.com/pascalschoenerstedt/pi-setup.git
 git push -u origin main
 ```
